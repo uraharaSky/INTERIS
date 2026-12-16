@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/INTERIS.iml" filepath="$PROJECT_DIR$/.idea/INTERIS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/interis.iml" filepath="$PROJECT_DIR$/.idea/interis.iml" />
     </modules>
   </component>
 </project>
